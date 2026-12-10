@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://twilightsenior.github.io/dexscreener-desktop-tool-for-windows/sitemap.xml
